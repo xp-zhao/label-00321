@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { useTranslation } from 'react-i18next';
+import NavBar from '@/components/nav-bar';
 import AssetCard from '@/components/asset-card';
 import IndexTemp from '@/components/index-temp';
 import QuickEntry from '@/components/quick-entry';
@@ -9,6 +11,7 @@ import { assetData, indexTempData, quickEntries } from '@/lib/mock-data';
 import styles from './page.module.scss';
 
 export default function HomePage() {
+  const { t } = useTranslation();
   const [isLoaded, setIsLoaded] = useState(false);
 
   useEffect(() => {
@@ -18,6 +21,8 @@ export default function HomePage() {
 
   return (
     <div className={styles.page}>
+      <NavBar title={t('home.title')} showBack={false} showLanguageSwitch={true} transparent={true} />
+      
       {/* 顶部状态栏占位 */}
       <div className={styles.statusBar} />
       

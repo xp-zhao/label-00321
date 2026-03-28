@@ -1,0 +1,49 @@
+{
+  "navBar": {
+    "home": "Home",
+    "fundList": "Fund List",
+    "language": "Language"
+  },
+  "home": {
+    "title": "Fund Management System",
+    "totalAssets": "Total Assets",
+    "yesterdayReturn": "Yesterday's Return",
+    "monthReturn": "Monthly Return",
+    "quickEntry": "Quick Entry",
+    "myFunds": "My Funds",
+    "fundRanking": "Fund Ranking",
+    "hotFunds": "Hot Funds",
+    "newFunds": "New Funds",
+    "fundRecommendation": "Fund Recommendation"
+  },
+  "fundList": {
+    "title": "Fund List",
+    "search": "Search Fund",
+    "fundCode": "Fund Code",
+    "fundName": "Fund Name",
+    "fundType": "Fund Type",
+    "netValue": "Net Value",
+    "changeRate": "Change Rate",
+    "operation": "Operation",
+    "view": "View"
+  },
+  "fundDetail": {
+    "title": "Fund Detail",
+    "basicInfo": "Basic Information",
+    "fundCode": "Fund Code",
+    "fundName": "Fund Name",
+    "fundType": "Fund Type",
+    "establishDate": "Establish Date",
+    "fundManager": "Fund Manager",
+    "fundScale": "Fund Scale",
+    "netValue": "Latest Net Value",
+    "changeRate": "Change Rate",
+    "performanceChart": "Performance Chart"
+  },
+  "common": {
+    "loading": "Loading...",
+    "noData": "No Data",
+    "error": "Loading Failed",
+    "retry": "Retry"
+  }
+}
