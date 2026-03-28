@@ -1,6 +1,7 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
+import { useTranslation } from 'react-i18next';
 import styles from './index.module.scss';
 
 interface NavBarProps {
@@ -8,18 +9,26 @@ interface NavBarProps {
   showBack?: boolean;
   rightContent?: React.ReactNode;
   transparent?: boolean;
+  showLanguageSwitch?: boolean;
 }
 
 export default function NavBar({ 
   title, 
   showBack = true, 
   rightContent,
-  transparent = false 
+  transparent = false,
+  showLanguageSwitch = false
 }: NavBarProps) {
   const router = useRouter();
+  const { i18n, t } = useTranslation();
 
   const handleBack = () => {
     router.back();
+  };
+
+  const toggleLanguage = () => {
+    const newLang = i18n.language === 'zh' ? 'en' : 'zh';
+    i18n.changeLanguage(newLang);
   };
 
   return (
@@ -34,7 +43,18 @@ export default function NavBar({
         )}
       </div>
       <div className={styles.title}>{title}</div>
-      <div className={styles.right}>{rightContent}</div>
+      <div className={styles.right}>
+        {rightContent}
+        {showLanguageSwitch && (
+          <button 
+            className={styles.languageBtn}
+            onClick={toggleLanguage}
+            aria-label={t('navBar.language')}
+          >
+            {i18n.language === 'zh' ? 'EN' : '中'}
+          </button>
+        )}
+      </div>
     </div>
   );
 }

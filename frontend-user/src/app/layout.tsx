@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import '@/styles/globals.scss';
+import '@/lib/i18n';
 
 export const metadata: Metadata = {
   title: '金融理财 - 您的智能投资助手',

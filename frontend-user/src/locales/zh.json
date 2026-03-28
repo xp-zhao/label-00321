@@ -1,0 +1,49 @@
+{
+  "navBar": {
+    "home": "首页",
+    "fundList": "基金列表",
+    "language": "语言"
+  },
+  "home": {
+    "title": "基金管理系统",
+    "totalAssets": "总资产",
+    "yesterdayReturn": "昨日收益",
+    "monthReturn": "本月收益",
+    "quickEntry": "快捷入口",
+    "myFunds": "我的基金",
+    "fundRanking": "基金排行",
+    "hotFunds": "热门基金",
+    "newFunds": "新发基金",
+    "fundRecommendation": "基金推荐"
+  },
+  "fundList": {
+    "title": "基金列表",
+    "search": "搜索基金",
+    "fundCode": "基金代码",
+    "fundName": "基金名称",
+    "fundType": "基金类型",
+    "netValue": "净值",
+    "changeRate": "涨跌幅",
+    "operation": "操作",
+    "view": "查看"
+  },
+  "fundDetail": {
+    "title": "基金详情",
+    "basicInfo": "基本信息",
+    "fundCode": "基金代码",
+    "fundName": "基金名称",
+    "fundType": "基金类型",
+    "establishDate": "成立日期",
+    "fundManager": "基金经理",
+    "fundScale": "基金规模",
+    "netValue": "最新净值",
+    "changeRate": "涨跌幅",
+    "performanceChart": "业绩走势"
+  },
+  "common": {
+    "loading": "加载中...",
+    "noData": "暂无数据",
+    "error": "加载失败",
+    "retry": "重试"
+  }
+}
