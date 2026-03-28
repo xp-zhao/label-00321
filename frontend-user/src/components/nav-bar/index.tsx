@@ -1,6 +1,7 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
+import { useTranslation } from 'react-i18next';
 import styles from './index.module.scss';
 
 interface NavBarProps {
@@ -8,25 +9,33 @@ interface NavBarProps {
   showBack?: boolean;
   rightContent?: React.ReactNode;
   transparent?: boolean;
+  showLanguageSwitch?: boolean;
 }
 
 export default function NavBar({ 
   title, 
   showBack = true, 
   rightContent,
-  transparent = false 
+  transparent = false,
+  showLanguageSwitch = false
 }: NavBarProps) {
   const router = useRouter();
+  const { t, i18n } = useTranslation();
 
   const handleBack = () => {
     router.back();
+  };
+
+  const toggleLanguage = () => {
+    const newLang = i18n.language === 'zh' ? 'en' : 'zh';
+    i18n.changeLanguage(newLang);
   };
 
   return (
     <div className={`${styles.navbar} ${transparent ? styles.transparent : ''}`}>
       <div className={styles.left}>
         {showBack && (
-          <button className={styles.backBtn} onClick={handleBack} aria-label="返回">
+          <button className={styles.backBtn} onClick={handleBack} aria-label={t('common.back')}>
             <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
               <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
             </svg>
@@ -34,7 +43,14 @@ export default function NavBar({
         )}
       </div>
       <div className={styles.title}>{title}</div>
-      <div className={styles.right}>{rightContent}</div>
+      <div className={styles.right}>
+        {rightContent}
+        {showLanguageSwitch && (
+          <button className={styles.langBtn} onClick={toggleLanguage} aria-label={t('common.language')}>
+            {i18n.language === 'zh' ? 'EN' : '中'}
+          </button>
+        )}
+      </div>
     </div>
   );
 }

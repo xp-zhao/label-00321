@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useMemo } from 'react';
+import { useTranslation } from 'react-i18next';
 import NavBar from '@/components/nav-bar';
 import FundCard from '@/components/fund-card';
 import { fundCategories, fundListData } from '@/lib/mock-data';
@@ -9,6 +10,7 @@ import styles from './page.module.scss';
 type SortType = 'default' | 'dayChangeDesc' | 'dayChangeAsc' | 'yearChange';
 
 export default function FundListPage() {
+  const { t } = useTranslation();
   const [activeCategory, setActiveCategory] = useState('all');
   const [sortType, setSortType] = useState<SortType>('default');
 
@@ -31,7 +33,7 @@ export default function FundListPage() {
 
   return (
     <div className={styles.page}>
-      <NavBar title="基金列表" />
+      <NavBar title={t('fundList.title')} showLanguageSwitch={true} />
 
       {/* 分类标签 */}
       <div className={styles.categoryWrapper}>
@@ -52,7 +54,7 @@ export default function FundListPage() {
 
       {/* 列表头部 */}
       <div className={styles.listHeader}>
-        <span className={styles.fundCount}>共 {filteredFunds.length} 只基金</span>
+        <span className={styles.fundCount}>{t('fundList.total', { count: filteredFunds.length })}</span>
         <div className={styles.sortOptions}>
           <button 
             className={`${styles.sortBtn} ${
@@ -68,7 +70,7 @@ export default function FundListPage() {
               }
             }}
           >
-            <span>日涨跌</span>
+            <span>{t('fundList.dayChange')}</span>
             <svg 
               viewBox="0 0 24 24" 
               width="14" 
@@ -92,7 +94,7 @@ export default function FundListPage() {
         ) : (
           <div className={styles.emptyState}>
             <div className={styles.emptyIcon}>📋</div>
-            <div className={styles.emptyText}>暂无相关基金</div>
+            <div className={styles.emptyText}>{t('fundList.noFunds')}</div>
           </div>
         )}
       </div>

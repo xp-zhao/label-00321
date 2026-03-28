@@ -1,0 +1,89 @@
+{
+  "common": {
+    "back": "Back",
+    "show": "Show",
+    "hide": "Hide",
+    "language": "Language",
+    "chinese": "中文",
+    "english": "English"
+  },
+  "home": {
+    "title": "Financial Management",
+    "subtitle": "Your Smart Investment Assistant",
+    "recommendTitle": "Recommended Funds",
+    "oneYear": "1 year"
+  },
+  "asset": {
+    "title": "My Assets (CNY)",
+    "yesterdayProfit": "Yesterday's Profit",
+    "totalProfit": "Total Profit",
+    "profitRate": "Profit Rate"
+  },
+  "index": {
+    "title": "Index Temperature",
+    "subtitle": "Market Valuation Reference",
+    "temperatureHigh": "High",
+    "temperatureMedium": "Medium",
+    "temperatureLow": "Low",
+    "temperatureVeryLow": "Very Low"
+  },
+  "quick": {
+    "fund": "Funds",
+    "stock": "Stocks",
+    "bond": "Bonds",
+    "insurance": "Insurance",
+    "deposit": "Deposits",
+    "gold": "Gold",
+    "loan": "Loans",
+    "more": "More"
+  },
+  "fundList": {
+    "title": "Fund List",
+    "total": "{{count}} funds",
+    "dayChange": "Day Change",
+    "noFunds": "No related funds"
+  },
+  "fundDetail": {
+    "title": "Fund Detail",
+    "dayChange": "Day Change",
+    "nav": "Net Worth",
+    "fundManager": "Fund Manager",
+    "yearsOfExperience": "{{years}} years",
+    "managementScale": "Scale {{scale}}",
+    "historicalPerformance": "Historical Performance",
+    "performance": {
+      "week": "Week",
+      "month": "Month",
+      "threeMonth": "3 Months",
+      "sixMonth": "6 Months",
+      "year": "Year",
+      "threeYear": "3 Years"
+    },
+    "fundProfile": "Fund Profile",
+    "profile": {
+      "establishDate": "Establish Date",
+      "scale": "Scale",
+      "custodian": "Custodian",
+      "company": "Company",
+      "minPurchase": "Min Purchase",
+      "feeRate": "Fee Rate"
+    },
+    "holdings": "Top 10 Holdings",
+    "tradeRules": "Trade Rules",
+    "rules": {
+      "purchaseFee": "Purchase Fee",
+      "redeemFee": "Redeem Fee",
+      "minPurchaseAmount": "Min Purchase Amount",
+      "minHoldAmount": "Min Hold Amount",
+      "confirmDay": "Confirm Day",
+      "redeemDay": "Redeem Day"
+    },
+    "timeRange": {
+      "1m": "1 Month",
+      "3m": "3 Months",
+      "6m": "6 Months",
+      "1y": "1 Year",
+      "all": "All"
+    }
+  }
+}

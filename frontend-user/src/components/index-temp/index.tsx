@@ -1,5 +1,6 @@
 'use client';
 
+import { useTranslation } from 'react-i18next';
 import { formatPercent } from '@/lib/utils';
 import styles from './index.module.scss';
 
@@ -17,6 +18,8 @@ interface IndexTempProps {
 }
 
 export default function IndexTemp({ data }: IndexTempProps) {
+  const { t } = useTranslation();
+
   const getTemperatureColor = (temp: number) => {
     if (temp >= 70) return styles.hot;
     if (temp >= 50) return styles.warm;
@@ -25,17 +28,17 @@ export default function IndexTemp({ data }: IndexTempProps) {
   };
 
   const getTemperatureText = (temp: number) => {
-    if (temp >= 70) return '偏高';
-    if (temp >= 50) return '适中';
-    if (temp >= 30) return '偏低';
-    return '低估';
+    if (temp >= 70) return t('index.temperatureHigh');
+    if (temp >= 50) return t('index.temperatureMedium');
+    if (temp >= 30) return t('index.temperatureLow');
+    return t('index.temperatureVeryLow');
   };
 
   return (
     <div className={styles.container}>
       <div className={styles.header}>
-        <h3 className={styles.title}>指数温度</h3>
-        <span className={styles.subtitle}>市场估值参考</span>
+        <h3 className={styles.title}>{t('index.title')}</h3>
+        <span className={styles.subtitle}>{t('index.subtitle')}</span>
       </div>
 
       <div className={styles.indexList}>

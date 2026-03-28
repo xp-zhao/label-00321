@@ -57,4 +57,22 @@
   display: flex;
   align-items: center;
   justify-content: flex-end;
+  gap: $spacing-sm;
+}
+
+.langBtn {
+  @include flex-center;
+  width: 32px;
+  height: 32px;
+  margin-right: -$spacing-xs;
+  color: $color-text-primary;
+  background-color: $color-bg-card;
+  border-radius: $radius-full;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  transition: background-color $transition-fast;
+
+  &:active {
+    background-color: $color-border-light;
+  }
 }

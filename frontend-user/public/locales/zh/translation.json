@@ -1,0 +1,89 @@
+{
+  "common": {
+    "back": "返回",
+    "show": "显示",
+    "hide": "隐藏",
+    "language": "语言",
+    "chinese": "中文",
+    "english": "English"
+  },
+  "home": {
+    "title": "金融理财",
+    "subtitle": "您的智能投资助手",
+    "recommendTitle": "精选好基",
+    "oneYear": "近一年"
+  },
+  "asset": {
+    "title": "我的资产(元)",
+    "yesterdayProfit": "昨日收益",
+    "totalProfit": "累计收益",
+    "profitRate": "收益率"
+  },
+  "index": {
+    "title": "指数温度",
+    "subtitle": "市场估值参考",
+    "temperatureHigh": "偏高",
+    "temperatureMedium": "适中",
+    "temperatureLow": "偏低",
+    "temperatureVeryLow": "低估"
+  },
+  "quick": {
+    "fund": "基金",
+    "stock": "股票",
+    "bond": "债券",
+    "insurance": "保险",
+    "deposit": "存款",
+    "gold": "黄金",
+    "loan": "贷款",
+    "more": "更多"
+  },
+  "fundList": {
+    "title": "基金列表",
+    "total": "共 {{count}} 只基金",
+    "dayChange": "日涨跌",
+    "noFunds": "暂无相关基金"
+  },
+  "fundDetail": {
+    "title": "基金详情",
+    "dayChange": "日涨跌幅",
+    "nav": "单位净值",
+    "fundManager": "基金经理",
+    "yearsOfExperience": "从业 {{years}}",
+    "managementScale": "管理规模 {{scale}}",
+    "historicalPerformance": "历史业绩",
+    "performance": {
+      "week": "近一周",
+      "month": "近一月",
+      "threeMonth": "近三月",
+      "sixMonth": "近六月",
+      "year": "近一年",
+      "threeYear": "近三年"
+    },
+    "fundProfile": "基金档案",
+    "profile": {
+      "establishDate": "成立日期",
+      "scale": "基金规模",
+      "custodian": "托管银行",
+      "company": "基金公司",
+      "minPurchase": "最低申购",
+      "feeRate": "管理费率"
+    },
+    "holdings": "基金持仓（前十大）",
+    "tradeRules": "交易规则",
+    "rules": {
+      "purchaseFee": "申购费率",
+      "redeemFee": "赎回费率",
+      "minPurchaseAmount": "最低申购金额",
+      "minHoldAmount": "最低持有份额",
+      "confirmDay": "买入确认日",
+      "redeemDay": "赎回到账日"
+    },
+    "timeRange": {
+      "1m": "近1月",
+      "3m": "近3月",
+      "6m": "近6月",
+      "1y": "近1年",
+      "all": "全部"
+    }
+  }
+}
