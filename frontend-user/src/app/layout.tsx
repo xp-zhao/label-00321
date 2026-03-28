@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import '@/styles/globals.scss';
+import I18nProvider from '@/components/i18n-provider';
 
 export const metadata: Metadata = {
   title: '金融理财 - 您的智能投资助手',
@@ -43,7 +44,9 @@ export default function RootLayout({
         />
       </head>
       <body>
-        {children}
+        <I18nProvider>
+          {children}
+        </I18nProvider>
       </body>
     </html>
   );
